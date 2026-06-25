@@ -1,5 +1,7 @@
 # ARENA Fundamentals Projects
 
+![SimpleMLP training on MNIST](assets/mnist-training.png)
+
 My completed implementations from the fundamentals chapter of
 [ARENA 3.0](https://github.com/callummcdougall/ARENA_3.0).
 
