@@ -1,0 +1,28 @@
+# Upstream course checkout
+ARENA_3.0/
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# Downloaded data and generated model artifacts
+data/
+*.pt
+*.pth
+*.ckpt
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+

@@ -1,0 +1,14 @@
+einops
+ipykernel
+ipywidgets
+jaxtyping
+jupyter
+numpy
+pillow
+plotly
+rich
+torch
+torchinfo
+torchvision
+tqdm
+
